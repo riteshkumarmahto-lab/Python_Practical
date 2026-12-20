@@ -1,0 +1,95 @@
+{
+    "threshold": 60,
+    "summary": {
+        "overall": {
+            "count": 12,
+            "mean": 68.58,
+            "min": 45.0,
+            "max": 91.0
+        },
+        "by_branch": {
+            "CIVIL": {
+                "count": 2,
+                "mean": 63.0,
+                "min": 59.0,
+                "max": 67.0
+            },
+            "CSE": {
+                "count": 4,
+                "mean": 67.5,
+                "min": 45.0,
+                "max": 88.0
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 67.0,
+                "min": 48.0,
+                "max": 79.0
+            },
+            "MECH": {
+                "count": 3,
+                "mean": 75.33,
+                "min": 63.0,
+                "max": 91.0
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 82.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya Patel",
+            "Branch": "ECE",
+            "Score": 74.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Meera Iyer",
+            "Branch": "MECH",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sana Khan",
+            "Branch": "CIVIL",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Vihaan Das",
+            "Branch": "MECH",
+            "Score": 63.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Isha Verma",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Tara Joshi",
+            "Branch": "ECE",
+            "Score": 79.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Nisha Rao",
+            "Branch": "MECH",
+            "Score": 72.0,
+            "Status": "Pass"
+        }
+    ]
+}
